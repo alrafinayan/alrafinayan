@@ -10,7 +10,7 @@ CSE student at **United International University**, Dhaka, Bangladesh. I build s
 
 An offline Android bus simulator set in Bangladesh. Drive from Mirpur 10 to Jatrabari, or take a return trip between Dhaka and Chapainawabganj or Cox’s Bazar. Built with Godot 4 and GDScript for ARM64 phones.
 
-[Explore the game](https://github.com/alrafinayan/Dhaka-City-Coach) · [বাংলা নির্দেশিকা](https://github.com/alrafinayan/Dhaka-City-Coach/blob/main/UPDATES-BN.md)
+[Download Android APK](https://github.com/alrafinayan/Dhaka-City-Coach/releases/latest/download/dhaka-release.apk) · [Explore the game](https://github.com/alrafinayan/Dhaka-City-Coach) · [বাংলা নির্দেশিকা](https://github.com/alrafinayan/Dhaka-City-Coach/blob/main/UPDATES-BN.md)
 
 ## Featured project
 
