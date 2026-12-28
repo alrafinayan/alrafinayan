@@ -2,7 +2,7 @@
 
 CSE student at **United International University**, Dhaka, Bangladesh. I build small, useful tools for Bangladeshi students and small businesses, and I maintain the official website for my school's centenary celebration.
 
-**56 public repositories** — education tools, Bangladesh utilities, and developer tools, each with a README and tests.
+**60 public repositories** — education tools, Bangladesh utilities, and developer tools, each with a README and tests.
 
 ## Featured project
 
@@ -10,16 +10,14 @@ CSE student at **United International University**, Dhaka, Bangladesh. I build s
 
 ## Try them live
 
+- **[BD Job Prep Tracker](https://github.com/alrafinayan/bd-job-prep-tracker)** — Syllabus tracker, timed mock quiz and study log for BCS/bank job prep. [Live demo](https://alrafinayan.github.io/bd-job-prep-tracker/)
+- **[Mess Meal Manager BD](https://github.com/alrafinayan/mess-meal-manager-bd)** — Mess meal, bazar and shared-cost manager with monthly settlement. [Live demo](https://alrafinayan.github.io/mess-meal-manager-bd/)
+- **[Library Management App](https://github.com/alrafinayan/library-management-app)** — Book catalog, members, issue/return and overdue fines. [Live demo](https://alrafinayan.github.io/library-management-app/)
+- **[Dev Snippet Vault](https://github.com/alrafinayan/dev-snippet-vault)** — Searchable code snippet manager with tags and import/export. [Live demo](https://alrafinayan.github.io/dev-snippet-vault/)
 - **[BD Exam Prep](https://github.com/alrafinayan/bd-exam-prep)** — Timed BCS/job-exam MCQ practice with explanations and progress tracking. [Live demo](https://alrafinayan.github.io/bd-exam-prep/)
 - **[Bangla Typing Tutor](https://github.com/alrafinayan/bangla-typing-tutor)** — Graded Bangla typing lessons with live WPM, accuracy and mistake highlighting. [Live demo](https://alrafinayan.github.io/bangla-typing-tutor/)
 - **[Student Budget Planner BD](https://github.com/alrafinayan/student-budget-planner-bd)** — Monthly income/expense planner with category chart, budget limits and CSV export. [Live demo](https://alrafinayan.github.io/student-budget-planner-bd/)
-- **[Flashcard Study App](https://github.com/alrafinayan/flashcard-study-app)** — Spaced-repetition flashcards (SM-2) with multiple decks and JSON import/export. [Live demo](https://alrafinayan.github.io/flashcard-study-app/)
 - **[Class Attendance Manager](https://github.com/alrafinayan/class-attendance-manager)** — Digital class register: daily marking, monthly reports, CSV exports. [Live demo](https://alrafinayan.github.io/class-attendance-manager/)
-- **[Typing Speed Test](https://github.com/alrafinayan/typing-speed-test)** — One-minute typing test with live WPM and accuracy. [Live demo](https://alrafinayan.github.io/typing-speed-test/)
-- **[Pomodoro Study Timer](https://github.com/alrafinayan/pomodoro-study-timer)** — 25 minutes focus, 5 minutes rest. [Live demo](https://alrafinayan.github.io/pomodoro-study-timer/)
-- **[Bangla–English Vocab Flashcards](https://github.com/alrafinayan/bangla-english-vocab-flashcards)** — Interactive flashcards for English learners. [Live demo](https://alrafinayan.github.io/bangla-english-vocab-flashcards/)
-- **[Invoice Generator BD](https://github.com/alrafinayan/invoice-generator-bd)** — Free browser-only invoice generator; print or save as PDF. [Live demo](https://alrafinayan.github.io/invoice-generator-bd/)
-- **[Color Palette Generator](https://github.com/alrafinayan/color-palette-generator)** — Harmonious five-color palettes, click to copy. [Live demo](https://alrafinayan.github.io/color-palette-generator/)
 
 ## Education tools
 
