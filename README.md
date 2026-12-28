@@ -2,7 +2,15 @@
 
 CSE student at **United International University**, Dhaka, Bangladesh. I build small, useful tools for Bangladeshi students and small businesses, and I maintain the official website for my school's centenary celebration.
 
-**60 public repositories** — education tools, Bangladesh utilities, and developer tools, each with a README and tests.
+**61 public repositories** — education tools, Bangladesh utilities, and developer tools, each with a README and tests.
+
+## Main Project
+
+### [Dhaka City Coach](https://github.com/alrafinayan/Dhaka-City-Coach)
+
+An offline Android bus simulator set in Bangladesh. Drive from Mirpur 10 to Jatrabari, or take a return trip between Dhaka and Chapainawabganj or Cox’s Bazar. Built with Godot 4 and GDScript for ARM64 phones.
+
+[Explore the game](https://github.com/alrafinayan/Dhaka-City-Coach) · [বাংলা নির্দেশিকা](https://github.com/alrafinayan/Dhaka-City-Coach/blob/main/UPDATES-BN.md)
 
 ## Featured project
 
