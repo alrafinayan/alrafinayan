@@ -2,7 +2,7 @@
 
 CSE student at **United International University**, Dhaka, Bangladesh. I build small, useful tools for Bangladeshi students and small businesses, and I maintain the official website for my school's centenary celebration.
 
-**70 public repositories** — education tools, Bangladesh utilities, and developer tools, each with a README and tests.
+**74 public repositories** — education tools, Bangladesh utilities, and developer tools, each with a README and tests.
 
 ## Main Project
 
@@ -18,14 +18,14 @@ An offline Android bus simulator set in Bangladesh. Drive from Mirpur 10 to Jatr
 
 ## Try them live
 
+- **[IELTS Vocab Master Studio](https://github.com/alrafinayan/ielts-vocab-master-studio)** — 48 IELTS words, spaced-repetition flashcards, meaning & spelling quizzes. [Live demo](https://alrafinayan.github.io/ielts-vocab-master-studio/)
+- **[BD Salary & Tax Planner](https://github.com/alrafinayan/bd-salary-tax-planner)** — Payslip, exemption caps, slab-by-slab tax breakdown, scenario comparison. [Live demo](https://alrafinayan.github.io/bd-salary-tax-planner/)
+- **[Git Command Explorer](https://github.com/alrafinayan/git-command-explorer)** — 46 Git commands, command builder, cheat-sheet export, scenario quiz. [Live demo](https://alrafinayan.github.io/git-command-explorer/)
+- **[Habit Tracker Analytics](https://github.com/alrafinayan/habit-tracker-analytics)** — Streaks, 12-week heatmap, weekly goals, category analytics. [Live demo](https://alrafinayan.github.io/habit-tracker-analytics/)
 - **[HSC ICT Practice Hub](https://github.com/alrafinayan/hsc-ict-practice-hub)** — 6 chapters, 36 explained MCQs, timed exam mode and mastery dashboard. [Live demo](https://alrafinayan.github.io/hsc-ict-practice-hub/)
 - **[Basha Bhara Rent Manager BD](https://github.com/alrafinayan/basha-bhara-rent-manager-bd)** — Flats, tenants, monthly bills, partial payments, dues ledger and printable receipts. [Live demo](https://alrafinayan.github.io/basha-bhara-rent-manager-bd/)
 - **[API Workbench DevTools](https://github.com/alrafinayan/api-workbench-devtools)** — JSON validate/format, tree view, JSONPath queries, diff and TypeScript generation. [Live demo](https://alrafinayan.github.io/api-workbench-devtools/)
 - **[Bangladeshi Meal & Nutrition Planner](https://github.com/alrafinayan/bangladeshi-meal-nutrition-planner)** — 81 Bangladeshi foods, weekly meal plan, calorie targets and auto bazar list. [Live demo](https://alrafinayan.github.io/bangladeshi-meal-nutrition-planner/)
-- **[Spoken English Practice Studio](https://github.com/alrafinayan/spoken-english-practice-studio)** — Graded lessons with dialogues, Bangla flashcards, grammar quiz and shadowing timer. [Live demo](https://alrafinayan.github.io/spoken-english-practice-studio/)
-- **[Shop Inventory Manager BD](https://github.com/alrafinayan/shop-inventory-manager-bd)** — Inventory + POS for small shops: stock alerts, cart profit, sales reports. [Live demo](https://alrafinayan.github.io/shop-inventory-manager-bd/)
-- **[University Course Planner BD](https://github.com/alrafinayan/university-course-planner-bd)** — Semester credits, GPA/CGPA forecast, clash and prerequisite warnings. [Live demo](https://alrafinayan.github.io/university-course-planner-bd/)
-- **[Regex Playground Pro](https://github.com/alrafinayan/regex-playground-pro)** — Live regex matching, capture groups, pattern explainer and BD presets. [Live demo](https://alrafinayan.github.io/regex-playground-pro/)
 
 ## Education tools
 
