@@ -2,7 +2,7 @@
 
 CSE student at **United International University**, Dhaka, Bangladesh. I build small, useful tools for Bangladeshi students and small businesses, and I maintain the official website for my school's centenary celebration.
 
-**78 public repositories** — education tools, Bangladesh utilities, and developer tools, each with a README and tests.
+**82 public repositories** — education tools, Bangladesh utilities, and developer tools, each with a README and tests.
 
 ## Main Project
 
@@ -18,14 +18,14 @@ An offline Android bus simulator set in Bangladesh. Drive from Mirpur 10 to Jatr
 
 ## Try them live
 
+- **[SSC Math Practice Studio](https://github.com/alrafinayan/ssc-math-practice-studio)** — 42 explained MCQs in 6 topics, timed mock tests, weak-topic analytics, study plans. [Live demo](https://alrafinayan.github.io/ssc-math-practice-studio/)
+- **[Tuition Fee Manager BD](https://github.com/alrafinayan/tuition-fee-manager-bd)** — Students, batches, monthly invoices, partial payments, due list, collection reports. [Live demo](https://alrafinayan.github.io/tuition-fee-manager-bd/)
+- **[Markdown Workbench Pro](https://github.com/alrafinayan/markdown-workbench-pro)** — Multi-document Markdown editor, live preview, outline, templates, HTML export. [Live demo](https://alrafinayan.github.io/markdown-workbench-pro/)
+- **[Dhaka Bus Route Planner BD](https://github.com/alrafinayan/dhaka-bus-route-planner-bd)** — Direct + one-transfer journey planning on sample route data, fare/time estimates, trip log. [Live demo](https://alrafinayan.github.io/dhaka-bus-route-planner-bd/)
 - **[BCS Preliminary Prep Studio](https://github.com/alrafinayan/bcs-preliminary-prep-studio)** — 56 explained MCQs in 7 subjects, timed mock tests with −0.5 negative marking, weak-topic analytics. [Live demo](https://alrafinayan.github.io/bcs-preliminary-prep-studio/)
 - **[Pharmacy Stock & Expiry Manager BD](https://github.com/alrafinayan/pharmacy-stock-expiry-manager-bd)** — Batch expiry alerts, low-stock warnings, sales with profit log, stock valuation. [Live demo](https://alrafinayan.github.io/pharmacy-stock-expiry-manager-bd/)
 - **[CSS Layout Playground Pro](https://github.com/alrafinayan/css-layout-playground-pro)** — Flexbox & Grid playground with live preview, 9 presets, generated CSS/HTML export. [Live demo](https://alrafinayan.github.io/css-layout-playground-pro/)
 - **[Family Health Record Manager](https://github.com/alrafinayan/family-health-record-manager)** — Members, vitals with BMI/BP categories, medicine schedule, appointments, printable summary. [Live demo](https://alrafinayan.github.io/family-health-record-manager/)
-- **[IELTS Vocab Master Studio](https://github.com/alrafinayan/ielts-vocab-master-studio)** — 48 IELTS words, spaced-repetition flashcards, meaning & spelling quizzes. [Live demo](https://alrafinayan.github.io/ielts-vocab-master-studio/)
-- **[BD Salary & Tax Planner](https://github.com/alrafinayan/bd-salary-tax-planner)** — Payslip, exemption caps, slab-by-slab tax breakdown, scenario comparison. [Live demo](https://alrafinayan.github.io/bd-salary-tax-planner/)
-- **[Git Command Explorer](https://github.com/alrafinayan/git-command-explorer)** — 46 Git commands, command builder, cheat-sheet export, scenario quiz. [Live demo](https://alrafinayan.github.io/git-command-explorer/)
-- **[Habit Tracker Analytics](https://github.com/alrafinayan/habit-tracker-analytics)** — Streaks, 12-week heatmap, weekly goals, category analytics. [Live demo](https://alrafinayan.github.io/habit-tracker-analytics/)
 
 ## Education tools
 
